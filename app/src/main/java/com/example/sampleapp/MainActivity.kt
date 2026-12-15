@@ -16,7 +16,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var adapter: AnimeAdapter
     private val api: ApiService by lazy {
         Retrofit.Builder()
-            .baseUrl("https://ani.emmmm.eu.org/")
+            .baseUrl("https://api.500403.xyz/")
             .addConverterFactory(GsonConverterFactory.create())
             .build()
             .create(ApiService::class.java)
